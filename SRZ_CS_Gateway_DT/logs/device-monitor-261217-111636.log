@@ -1,0 +1,146 @@
+11:17:01.333 > 
+11:17:01.334 > Timestamp: 2026-12-17 11:17:00
+11:17:01.334 > [Reading] ID 2
+11:17:01.334 > Payload: ID:2,T:28.12,H:73.96,PR:1012.45,AL:6.7,L:15775.5,LT:26.46,MA:28.52,DT:-1.66,ST:25.7,SM10:25.5,SM20:29.9,SM30:33.5,SAL:160,EC:291,PH:6.76,N:22,P:29,K:72,DEMO:1
+11:17:01.335 > Size: 158 bytes | RSSI: -50.0 dBm | SNR: 13.75 dB | margin: 26.25 dB | noise: -102.0 dBm | Freq Error: -1847 Hz
+11:17:01.335 > Link: received=2 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-50.0/-49.0 dBm
+11:17:01.339 > [EdgeAI] Healthy (99%) | logits H=3.87 A=-1.19 N=-1.67 | 3071 us | Optimal conditions
+11:17:01.762 > [Upload] OK id=2 | RSSI=-50.0 dBm | SNR=13.75 dB | margin=26.25 dB | noise=-102.0 dBm | recv=2 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:17:00
+11:17:31.332 > 
+11:17:31.333 > Timestamp: 2026-12-17 11:17:30
+11:17:31.333 > [Reading] ID 3
+11:17:31.334 > Payload: ID:3,T:28.34,H:73.32,PR:1012.10,AL:9.6,L:16941.3,LT:26.78,MA:28.74,DT:-1.56,ST:25.6,SM10:25.3,SM20:29.6,SM30:33.9,SAL:157,EC:286,PH:6.77,N:22,P:29,K:70,DEMO:1
+11:17:31.334 > Size: 158 bytes | RSSI: -54.0 dBm | SNR: 10.75 dB | margin: 23.25 dB | noise: -104.0 dBm | Freq Error: -1855 Hz
+11:17:31.335 > Link: received=3 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-49.0 dBm
+11:17:31.339 > [EdgeAI] Healthy (99%) | logits H=3.87 A=-1.19 N=-1.67 | 3038 us | Optimal conditions
+11:18:01.333 > [Upload] OK id=3 | RSSI=-54.0 dBm | SNR=10.75 dB | margin=23.25 dB | noise=-104.0 dBm | recv=3 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:17:30
+11:18:01.334 > 
+11:18:01.334 > Timestamp: 2026-12-17 11:18:00
+11:18:01.334 > [Reading] ID 4
+11:18:01.334 > Payload: ID:4,T:28.22,H:72.75,PR:1012.15,AL:9.2,L:16476.6,LT:26.59,MA:28.62,DT:-1.63,ST:25.6,SM10:25.2,SM20:30.0,SM30:33.4,SAL:157,EC:286,PH:6.76,N:23,P:29,K:71,DEMO:1
+11:18:01.335 > Size: 158 bytes | RSSI: -48.0 dBm | SNR: 11.00 dB | margin: 23.50 dB | noise: -102.0 dBm | Freq Error: -1864 Hz
+11:18:01.335 > Link: received=4 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:18:01.339 > [EdgeAI] Healthy (99%) | logits H=3.87 A=-1.19 N=-1.67 | 3164 us | Optimal conditions
+11:18:01.718 > [Upload] OK id=4 | RSSI=-48.0 dBm | SNR=11.00 dB | margin=23.50 dB | noise=-102.0 dBm | recv=4 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:18:00
+11:18:31.343 > 
+11:18:31.343 > Timestamp: 2026-12-17 11:18:30
+11:18:31.343 > [Reading] ID 5
+11:18:31.344 > Payload: ID:5,T:33.07,H:56.14,PR:1011.33,AL:16.0,L:31373.7,LT:35.03,MA:33.47,DT:1.96,ST:29.0,SM10:10.3,SM20:14.1,SM30:18.3,SAL:124,EC:226,PH:6.86,N:21,P:28,K:66,DEMO:1
+11:18:31.345 > Size: 158 bytes | RSSI: -50.0 dBm | SNR: 14.00 dB | margin: 26.50 dB | noise: -102.0 dBm | Freq Error: -1868 Hz
+11:18:31.345 > Link: received=5 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:18:31.349 > [EdgeAI] Abiotic (98%) | logits H=-0.71 A=3.46 N=-3.31 | 3157 us | Water Stress: Irrigation recommended
+11:18:31.803 > [Upload] OK id=5 | RSSI=-50.0 dBm | SNR=14.00 dB | margin=26.50 dB | noise=-102.0 dBm | recv=5 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:18:30
+11:19:01.344 > 
+11:19:01.345 > Timestamp: 2026-12-17 11:19:00
+11:19:01.345 > [Reading] ID 6
+11:19:01.345 > Payload: ID:6,T:33.23,H:55.98,PR:1011.53,AL:14.3,L:33897.8,LT:35.05,MA:33.63,DT:1.82,ST:29.0,SM10:10.7,SM20:14.5,SM30:18.4,SAL:124,EC:226,PH:6.86,N:21,P:27,K:67,DEMO:1
+11:19:01.345 > Size: 158 bytes | RSSI: -48.0 dBm | SNR: 10.25 dB | margin: 22.75 dB | noise: -103.0 dBm | Freq Error: -1872 Hz
+11:19:01.345 > Link: received=6 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:19:01.350 > [EdgeAI] Abiotic (98%) | logits H=-0.69 A=3.47 N=-3.34 | 3184 us | Water Stress: Irrigation recommended
+11:19:01.792 > [Upload] OK id=6 | RSSI=-48.0 dBm | SNR=10.25 dB | margin=22.75 dB | noise=-103.0 dBm | recv=6 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:19:00
+11:19:31.343 > 
+11:19:31.344 > Timestamp: 2026-12-17 11:19:30
+11:19:31.344 > [Reading] ID 7
+11:19:31.344 > Payload: ID:7,T:33.22,H:54.68,PR:1011.42,AL:15.3,L:33886.0,LT:35.07,MA:33.62,DT:1.85,ST:28.8,SM10:10.6,SM20:14.8,SM30:18.1,SAL:121,EC:220,PH:6.91,N:21,P:27,K:66,DEMO:1
+11:19:31.344 > Size: 158 bytes | RSSI: -49.0 dBm | SNR: 10.50 dB | margin: 23.00 dB | noise: -106.0 dBm | Freq Error: -1876 Hz
+11:19:31.344 > Link: received=7 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:19:31.349 > [EdgeAI] Abiotic (98%) | logits H=-0.69 A=3.47 N=-3.34 | 3401 us | Water Stress: Irrigation recommended
+11:19:31.775 > [Upload] OK id=7 | RSSI=-49.0 dBm | SNR=10.50 dB | margin=23.00 dB | noise=-106.0 dBm | recv=7 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:19:30
+11:20:01.343 > 
+11:20:01.343 > Timestamp: 2026-12-17 11:20:00
+11:20:01.344 > [Reading] ID 8
+11:20:01.344 > Payload: ID:8,T:33.01,H:53.60,PR:1011.45,AL:15.0,L:33793.9,LT:34.79,MA:33.41,DT:1.78,ST:28.9,SM10:10.7,SM20:14.5,SM30:18.4,SAL:121,EC:220,PH:6.90,N:21,P:26,K:67,DEMO:1
+11:20:01.344 > Size: 158 bytes | RSSI: -48.0 dBm | SNR: 10.50 dB | margin: 23.00 dB | noise: -104.0 dBm | Freq Error: -1881 Hz
+11:20:01.344 > Link: received=8 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:20:01.349 > [EdgeAI] Abiotic (98%) | logits H=-0.69 A=3.47 N=-3.34 | 3159 us | Water Stress: Irrigation recommended
+11:20:01.754 > [Upload] OK id=8 | RSSI=-48.0 dBm | SNR=10.50 dB | margin=23.00 dB | noise=-104.0 dBm | recv=8 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:20:00
+11:20:31.343 > 
+11:20:31.344 > Timestamp: 2026-12-17 11:20:30
+11:20:31.344 > [Reading] ID 9
+11:20:31.344 > Payload: ID:9,T:37.84,H:40.97,PR:1010.45,AL:23.4,L:56486.7,LT:38.96,MA:38.24,DT:1.11,ST:30.7,SM10:16.7,SM20:20.5,SM30:24.2,SAL:136,EC:247,PH:6.85,N:22,P:27,K:69,DEMO:1
+11:20:31.344 > Size: 158 bytes | RSSI: -48.0 dBm | SNR: 11.25 dB | margin: 23.75 dB | noise: -103.0 dBm | Freq Error: -1881 Hz
+11:20:31.345 > Link: received=9 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:20:31.349 > [EdgeAI] Abiotic (98%) | logits H=-0.72 A=3.44 N=-3.27 | 3167 us | Heat Stress: Consider shading/cooling
+11:21:01.343 > [Upload] OK id=9 | RSSI=-48.0 dBm | SNR=11.25 dB | margin=23.75 dB | noise=-103.0 dBm | recv=9 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:20:30
+11:21:01.344 > 
+11:21:01.344 > Timestamp: 2026-12-17 11:21:00
+11:21:01.344 > [Reading] ID 10
+11:21:01.344 > Payload: ID:10,T:37.71,H:39.53,PR:1010.58,AL:22.3,L:55186.8,LT:38.74,MA:38.11,DT:1.03,ST:30.6,SM10:16.7,SM20:20.5,SM30:23.7,SAL:136,EC:248,PH:6.86,N:22,P:26,K:69,DEMO:1
+11:21:01.344 > Size: 159 bytes | RSSI: -49.0 dBm | SNR: 10.50 dB | margin: 23.00 dB | noise: -105.0 dBm | Freq Error: -1885 Hz
+11:21:01.345 > Link: received=10 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-48.0 dBm
+11:21:01.349 > [EdgeAI] Abiotic (98%) | logits H=-0.72 A=3.44 N=-3.27 | 3152 us | Heat Stress: Consider shading/cooling
+11:21:01.720 > [Upload] OK id=10 | RSSI=-49.0 dBm | SNR=10.50 dB | margin=23.00 dB | noise=-105.0 dBm | recv=10 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:21:00
+11:21:23.625 > [Power] 298 s window: avg 0.006 V | -0.2 mA | -0.0 mW | peak 6.0 mA | -0.000 mWh
+11:21:24.031 > [Upload] Gateway power logged: {"avg_voltage_v":0.006,"avg_current_ma":-0.2,"avg_power_mw":-0.0,"peak_current_ma":6.0,"peak_power_mw":0,"min_voltage_v":0.000,"energy_mwh":-0.000,"energy_total_mwh":-0.00,"window_s":298,"uptime_s":300}
+11:21:31.343 > 
+11:21:31.343 > Timestamp: 2026-12-17 11:21:30
+11:21:31.343 > [Reading] ID 11
+11:21:31.344 > Payload: ID:11,T:37.66,H:39.22,PR:1010.88,AL:19.8,L:57801.0,LT:38.63,MA:38.06,DT:0.97,ST:30.7,SM10:16.8,SM20:20.7,SM30:23.4,SAL:138,EC:250,PH:6.87,N:22,P:26,K:69,DEMO:1
+11:21:31.344 > Size: 159 bytes | RSSI: -42.0 dBm | SNR: 13.50 dB | margin: 26.00 dB | noise: -101.0 dBm | Freq Error: -1885 Hz
+11:21:31.344 > Link: received=11 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:21:31.349 > [EdgeAI] Abiotic (98%) | logits H=-0.72 A=3.44 N=-3.27 | 3151 us | Heat Stress: Consider shading/cooling
+11:21:31.710 > [Upload] OK id=11 | RSSI=-42.0 dBm | SNR=13.50 dB | margin=26.00 dB | noise=-101.0 dBm | recv=11 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:21:30
+11:22:01.344 > 
+11:22:01.345 > Timestamp: 2026-12-17 11:22:00
+11:22:01.345 > [Reading] ID 12
+11:22:01.345 > Payload: ID:12,T:37.42,H:40.29,PR:1010.88,AL:19.8,L:56183.9,LT:38.35,MA:37.82,DT:0.94,ST:30.7,SM10:16.9,SM20:20.5,SM30:23.5,SAL:139,EC:252,PH:6.89,N:21,P:26,K:70,DEMO:1
+11:22:01.345 > Size: 159 bytes | RSSI: -51.0 dBm | SNR: 13.00 dB | margin: 25.50 dB | noise: -101.0 dBm | Freq Error: -1893 Hz
+11:22:01.345 > Link: received=12 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:22:01.349 > [EdgeAI] Abiotic (98%) | logits H=-0.71 A=3.50 N=-3.36 | 3164 us | Heat Stress: Consider shading/cooling
+11:22:31.344 > [Upload] OK id=12 | RSSI=-51.0 dBm | SNR=13.00 dB | margin=25.50 dB | noise=-101.0 dBm | recv=12 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:22:00
+11:22:31.344 > 
+11:22:31.344 > Timestamp: 2026-12-17 11:22:30
+11:22:31.344 > [Reading] ID 13
+11:22:31.345 > Payload: ID:13,T:27.82,H:68.11,PR:1012.36,AL:7.4,L:17302.2,LT:26.16,MA:28.22,DT:-1.66,ST:25.6,SM10:19.1,SM20:22.3,SM30:25.6,SAL:73,EC:132,PH:7.54,N:9,P:13,K:30,DEMO:1
+11:22:31.345 > Size: 157 bytes | RSSI: -50.0 dBm | SNR: 13.00 dB | margin: 25.50 dB | noise: -102.0 dBm | Freq Error: -1885 Hz
+11:22:31.345 > Link: received=13 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:22:31.350 > [EdgeAI] Nutrient (98%) | logits H=-0.17 A=-2.92 N=3.97 | 3161 us | Nutrient Stress: Check NPK levels
+11:22:31.776 > [Upload] OK id=13 | RSSI=-50.0 dBm | SNR=13.00 dB | margin=25.50 dB | noise=-102.0 dBm | recv=13 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:22:30
+11:23:01.345 > 
+11:23:01.346 > Timestamp: 2026-12-17 11:23:00
+11:23:01.346 > [Reading] ID 14
+11:23:01.346 > Payload: ID:14,T:27.79,H:67.24,PR:1012.59,AL:5.5,L:16295.8,LT:26.06,MA:28.19,DT:-1.74,ST:25.6,SM10:19.2,SM20:22.4,SM30:25.5,SAL:74,EC:135,PH:7.53,N:9,P:12,K:31,DEMO:1
+11:23:01.346 > Size: 157 bytes | RSSI: -49.0 dBm | SNR: 12.75 dB | margin: 25.25 dB | noise: -100.0 dBm | Freq Error: -1889 Hz
+11:23:01.346 > Link: received=14 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:23:01.350 > [EdgeAI] Nutrient (98%) | logits H=-0.17 A=-2.92 N=3.97 | 2998 us | Nutrient Stress: Check NPK levels
+11:23:01.766 > [Upload] OK id=14 | RSSI=-49.0 dBm | SNR=12.75 dB | margin=25.25 dB | noise=-100.0 dBm | recv=14 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:23:00
+11:23:31.345 > 
+11:23:31.345 > Timestamp: 2026-12-17 11:23:30
+11:23:31.345 > [Reading] ID 15
+11:23:31.346 > Payload: ID:15,T:27.95,H:67.57,PR:1012.42,AL:6.9,L:17462.2,LT:26.19,MA:28.35,DT:-1.76,ST:25.6,SM10:19.2,SM20:22.2,SM30:25.4,SAL:74,EC:134,PH:7.52,N:9,P:13,K:31,DEMO:1
+11:23:31.346 > Size: 157 bytes | RSSI: -49.0 dBm | SNR: 11.75 dB | margin: 24.25 dB | noise: -99.0 dBm | Freq Error: -1885 Hz
+11:23:31.348 > Link: received=15 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:23:31.351 > [EdgeAI] Nutrient (98%) | logits H=-0.17 A=-2.92 N=3.97 | 3029 us | Nutrient Stress: Check NPK levels
+11:23:32.181 > [Upload] OK id=15 | RSSI=-49.0 dBm | SNR=11.75 dB | margin=24.25 dB | noise=-99.0 dBm | recv=15 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:23:30
+11:24:01.346 > 
+11:24:01.347 > Timestamp: 2026-12-17 11:24:00
+11:24:01.347 > [Reading] ID 16
+11:24:01.347 > Payload: ID:16,T:27.78,H:68.72,PR:1012.79,AL:3.8,L:16943.3,LT:25.93,MA:28.18,DT:-1.85,ST:25.7,SM10:19.1,SM20:21.9,SM30:25.6,SAL:76,EC:139,PH:7.52,N:8,P:12,K:31,DEMO:1
+11:24:01.347 > Size: 157 bytes | RSSI: -49.0 dBm | SNR: 12.00 dB | margin: 24.50 dB | noise: -106.0 dBm | Freq Error: -1889 Hz
+11:24:01.348 > Link: received=16 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:24:01.352 > [EdgeAI] Nutrient (98%) | logits H=-0.16 A=-2.94 N=3.99 | 3033 us | Nutrient Stress: Check NPK levels
+11:24:01.669 > [Upload] OK id=16 | RSSI=-49.0 dBm | SNR=12.00 dB | margin=24.50 dB | noise=-106.0 dBm | recv=16 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:24:00
+11:24:31.336 > 
+11:24:31.336 > Timestamp: 2026-12-17 11:24:30
+11:24:31.336 > [Reading] ID 17
+11:24:31.336 > Payload: ID:17,T:27.43,H:70.87,PR:1012.82,AL:3.6,L:18704.3,LT:25.34,MA:27.83,DT:-2.09,ST:25.6,SM10:26.5,SM20:29.9,SM30:32.1,SAL:163,EC:297,PH:6.82,N:21,P:28,K:74,DEMO:1
+11:24:31.337 > Size: 159 bytes | RSSI: -50.0 dBm | SNR: 12.25 dB | margin: 24.75 dB | noise: -103.0 dBm | Freq Error: -1881 Hz
+11:24:31.337 > Link: received=17 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:24:31.341 > [EdgeAI] Healthy (99%) | logits H=3.88 A=-1.19 N=-1.67 | 3032 us | Optimal conditions
+11:24:31.816 > [Upload] OK id=17 | RSSI=-50.0 dBm | SNR=12.25 dB | margin=24.75 dB | noise=-103.0 dBm | recv=17 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:24:30
+11:25:01.336 > 
+11:25:01.336 > Timestamp: 2026-12-17 11:25:00
+11:25:01.336 > [Reading] ID 18
+11:25:01.336 > Payload: ID:18,T:27.38,H:72.53,PR:1012.90,AL:2.9,L:18683.7,LT:25.35,MA:27.78,DT:-2.04,ST:25.7,SM10:26.7,SM20:29.4,SM30:32.5,SAL:162,EC:294,PH:6.81,N:21,P:28,K:73,DEMO:1
+11:25:01.337 > Size: 159 bytes | RSSI: -53.0 dBm | SNR: 10.25 dB | margin: 22.75 dB | noise: -101.0 dBm | Freq Error: -1885 Hz
+11:25:01.338 > Link: received=18 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:25:01.342 > [EdgeAI] Healthy (99%) | logits H=3.88 A=-1.19 N=-1.67 | 3036 us | Optimal conditions
+11:25:02.028 > [Upload] OK id=18 | RSSI=-53.0 dBm | SNR=10.25 dB | margin=22.75 dB | noise=-101.0 dBm | recv=18 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:25:00
+11:25:31.336 > 
+11:25:31.336 > Timestamp: 2026-12-17 11:25:30
+11:25:31.336 > [Reading] ID 19
+11:25:31.336 > Payload: ID:19,T:27.61,H:72.11,PR:1013.00,AL:2.1,L:16386.1,LT:25.65,MA:28.01,DT:-1.96,ST:25.6,SM10:26.7,SM20:29.4,SM30:32.9,SAL:164,EC:299,PH:6.83,N:21,P:28,K:73,DEMO:1
+11:25:31.337 > Size: 159 bytes | RSSI: -48.0 dBm | SNR: 10.25 dB | margin: 22.75 dB | noise: -100.0 dBm | Freq Error: -1889 Hz
+11:25:31.337 > Link: received=19 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-54.0/-42.0 dBm
+11:25:31.342 > [EdgeAI] Healthy (99%) | logits H=3.88 A=-1.19 N=-1.67 | 3028 us | Optimal conditions
+11:25:31.684 > [Upload] OK id=19 | RSSI=-48.0 dBm | SNR=10.25 dB | margin=22.75 dB | noise=-100.0 dBm | recv=19 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-17 11:25:30

@@ -1,0 +1,17 @@
+12:02:30.763 > 
+12:02:30.763 > Timestamp: 2026-12-03 12:02:30
+12:02:30.763 > [Reading] ID 14
+12:02:30.763 > Payload: ID:14,T:27.50,H:56.00,PR:1016.82,AL:-29.7,L:201.7,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+12:02:30.764 > Size: 148 bytes | RSSI: -27.0 dBm | SNR: 13.25 dB | margin: 25.75 dB | noise: -105.0 dBm | Freq Error: -1470 Hz
+12:02:30.764 > Link: received=1 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-27.0/-27.0 dBm
+12:02:30.768 > [EdgeAI] Healthy (99%) | logits H=3.84 A=-1.19 N=-1.65 | 3188 us | Optimal conditions
+12:02:33.020 > [Auth] Signe
+12:02:34.741 > [Upload] OK id=14 | RSSI=-27.0 dBm | SNR=13.25 dB | margin=25.75 dB | noise=-105.0 dBm | recv=1 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 12:02:30
+12:03:01.067 > 
+12:03:01.067 > Timestamp: 2026-12-03 12:03:00
+12:03:01.067 > [Reading] ID 15
+12:03:01.067 > Payload: ID:15,T:27.60,H:56.60,PR:1016.79,AL:-29.4,L:197.5,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+12:03:01.067 > Size: 148 bytes | RSSI: -29.0 dBm | SNR: 12.25 dB | margin: 24.75 dB | noise: -109.0 dBm | Freq Error: -1465 Hz
+12:03:01.068 > Link: received=2 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-29.0/-27.0 dBm
+12:03:01.072 > [EdgeAI] Healthy (99%) | logits H=3.84 A=-1.19 N=-1.65 | 3139 us | Optimal conditions
+12:03:01.550 > [Upload] OK id=15 | RSSI=-29.0 dBm | SNR=12.25 dB | margin=24.75 dB | noise=-109.0 dBm | recv=2 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 12:03:00

@@ -1,0 +1,42 @@
+11:58:01.009 > 
+11:58:01.010 > Timestamp: 2026-12-03 11:58:00
+11:58:01.010 > [Reading] ID 5
+11:58:01.010 > Payload: ID:5,T:27.50,H:57.60,PR:1016.89,AL:-30.3,L:187.5,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:91.1,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+11:58:01.011 > Size: 146 bytes | RSSI: -36.0 dBm | SNR: 14.00 dB | margin: 26.50 dB | noise: -105.0 dBm | Freq Error: -1457 Hz
+11:58:01.011 > Link: received=4 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-34.0 dBm
+11:58:01.402 > [Upload] OK id=5 | RSSI=-36.0 dBm | SNR=14.00 dB | margin=26.50 dB | noise=-105.0 dBm | recv=4 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 11:58:00
+11:58:30.712 > 
+11:58:30.713 > Timestamp: 2026-12-03 11:58:30
+11:58:30.713 > [Reading] ID 6
+11:58:30.713 > Payload: ID:6,T:27.50,H:57.80,PR:1016.89,AL:-30.2,L:190.0,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+11:58:30.713 > Size: 147 bytes | RSSI: -29.0 dBm | SNR: 10.00 dB | margin: 22.50 dB | noise: -107.0 dBm | Freq Error: -1461 Hz
+11:58:30.713 > Link: received=5 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-29.0 dBm
+11:58:31.089 > [Upload] OK id=6 | RSSI=-29.0 dBm | SNR=10.00 dB | margin=22.50 dB | noise=-107.0 dBm | recv=5 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 11:58:30
+11:59:00.714 > 
+11:59:00.714 > Timestamp: 2026-12-03 11:59:00
+11:59:00.714 > [Reading] ID 7
+11:59:00.715 > Payload: ID:7,T:27.40,H:57.10,PR:1016.87,AL:-30.1,L:193.3,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:97.8,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+11:59:00.715 > Size: 146 bytes | RSSI: -28.0 dBm | SNR: 10.50 dB | margin: 23.00 dB | noise: -107.0 dBm | Freq Error: -1461 Hz
+11:59:00.715 > Link: received=6 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-28.0 dBm
+11:59:01.160 > [Upload] OK id=7 | RSSI=-28.0 dBm | SNR=10.50 dB | margin=23.00 dB | noise=-107.0 dBm | recv=6 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 11:59:00
+11:59:30.718 > 
+11:59:30.718 > Timestamp: 2026-12-03 11:59:30
+11:59:30.718 > [Reading] ID 8
+11:59:30.718 > Payload: ID:8,T:27.40,H:57.00,PR:1016.87,AL:-30.1,L:198.3,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+11:59:30.719 > Size: 147 bytes | RSSI: -27.0 dBm | SNR: 9.75 dB | margin: 22.25 dB | noise: -103.0 dBm | Freq Error: -1465 Hz
+11:59:30.719 > Link: received=7 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-27.0 dBm
+12:00:00.720 > [Upload] OK id=8 | RSSI=-27.0 dBm | SNR=9.75 dB | margin=22.25 dB | noise=-103.0 dBm | recv=7 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 11:59:30
+12:00:00.720 > 
+12:00:00.720 > Timestamp: 2026-12-03 12:00:00
+12:00:00.720 > [Reading] ID 9
+12:00:00.721 > Payload: ID:9,T:27.50,H:56.90,PR:1016.86,AL:-30.0,L:195.8,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+12:00:00.721 > Size: 147 bytes | RSSI: -28.0 dBm | SNR: 10.50 dB | margin: 23.00 dB | noise: -102.0 dBm | Freq Error: -1470 Hz
+12:00:00.721 > Link: received=8 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-27.0 dBm
+12:00:01.132 > [Upload] OK id=9 | RSSI=-28.0 dBm | SNR=10.50 dB | margin=23.00 dB | noise=-102.0 dBm | recv=8 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 12:00:00
+12:00:31.055 > 
+12:00:31.055 > Timestamp: 2026-12-03 12:00:30
+12:00:31.055 > [Reading] ID 10
+12:00:31.055 > Payload: ID:10,T:27.50,H:57.10,PR:1016.82,AL:-29.7,L:197.5,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+12:00:31.055 > Size: 148 bytes | RSSI: -27.0 dBm | SNR: 13.75 dB | margin: 26.25 dB | noise: -106.0 dBm | Freq Error: -1465 Hz
+12:00:31.055 > Link: received=9 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-37.0/-27.0 dBm
+12:00:31.421 > [Upload] OK id=10 | RSSI=-27.0 dBm | SNR=13.75 dB | margin=26.25 dB | noise=-106.0 dBm | recv=9 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-03 12:00:30

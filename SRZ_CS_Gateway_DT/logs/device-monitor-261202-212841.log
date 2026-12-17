@@ -1,0 +1,14 @@
+21:28:44.603 > 
+21:28:44.603 > Timestamp: 2026-12-02 21:28:44
+21:28:44.603 > [Reading] ID 1
+21:28:44.603 > Payload: ID:1,T:28.00,H:61.80,PR:1018.64,AL:-44.8,L:34.2,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+21:28:44.603 > Size: 146 bytes | RSSI: -32.0 dBm | SNR: 10.75 dB | margin: 23.25 dB | noise: -99.0 dBm | Freq Error: -1394 Hz
+21:28:44.603 > Link: received=1 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-32.0/-32.0 dBm
+21:28:47.029 > [Auth][Upload] OK id=1 | RSSI=-32.0 dBm | SNR=10.75 dB | margin=23.25 dB | noise=-99.0 dBm | recv=1 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-02 21:28:44
+21:29:16.855 > 
+21:29:16.856 > Timestamp: 2026-12-02 21:29:16
+21:29:16.856 > [Reading] ID 2
+21:29:16.856 > Payload: ID:2,T:28.00,H:61.80,PR:1018.65,AL:-44.9,L:16.7,LT:nan,MA:nan,DT:nan,ST:nan,SM10:nan,SM20:100.0,SM30:100.0,SAL:nan,EC:nan,PH:nan,N:nan,P:nan,K:nan
+21:29:16.856 > Size: 146 bytes | RSSI: -33.0 dBm | SNR: 12.75 dB | margin: 25.25 dB | noise: -99.0 dBm | Freq Error: -1402 Hz
+21:29:16.856 > Link: received=2 | missed=0 | crc_err=0 | loss=0.0% | min/max RSSI=-33.0/-32.0 dBm
+21:29:17.256 > [Upload] OK id=2 | RSSI=-33.0 dBm | SNR=12.75 dB | margin=25.25 dB | noise=-99.0 dBm | recv=2 | missed=0 | crc_err=0 | loss=0.0% | time=2026-12-02 21:29:16
